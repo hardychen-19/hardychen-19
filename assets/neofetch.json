@@ -1,7 +1,8 @@
 {
+  "image": "https://raw.githubusercontent.com/hardychen-19/hardychen-19/main/assets/neofetch-avatar.png",
   "coloredImage": false,
-  "removeBackground": true,
-  "imageScale": 1.1,
+  "removeBackground": false,
+  "imageScale": 1.0,
   "sections": [
     {
       "title": "{{username}}@github",
