@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://github.com/jeantimex/neofetch-profile">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://neofetch-profile.vercel.app/api?username=hardychen-19&theme=github-dark&config=https%3A%2F%2Fraw.githubusercontent.com%2Fhardychen-19%2Fhardychen-19%2Fmain%2Fassets%2Fneofetch.json&v=1">
-      <img alt="hardychen-19@github" src="https://neofetch-profile.vercel.app/api?username=hardychen-19&theme=github-light&config=https%3A%2F%2Fraw.githubusercontent.com%2Fhardychen-19%2Fhardychen-19%2Fmain%2Fassets%2Fneofetch.json&v=1">
+      <source media="(prefers-color-scheme: dark)" srcset="https://neofetch-profile.vercel.app/api?username=hardychen-19&theme=github-dark&config=https%3A%2F%2Fraw.githubusercontent.com%2Fhardychen-19%2Fhardychen-19%2Fmain%2Fassets%2Fneofetch.json&v=4">
+      <img alt="hardychen-19@github" src="https://neofetch-profile.vercel.app/api?username=hardychen-19&theme=github-light&config=https%3A%2F%2Fraw.githubusercontent.com%2Fhardychen-19%2Fhardychen-19%2Fmain%2Fassets%2Fneofetch.json&v=4">
     </picture>
   </a>
 </p>
